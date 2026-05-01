@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+resume.pdf
+cat_paper.pdf
+.env
